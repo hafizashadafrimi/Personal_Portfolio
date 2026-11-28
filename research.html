@@ -1,0 +1,582 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Research — Hafiza Shadaf Rimi</title>
+
+<meta name="description" content="Lumbar disc herniation detection on MRI and pneumonia detection on chest X-rays, with Grad-CAM, by Hafiza Shadaf Rimi.">
+
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=IBM+Plex+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body class="subpage">
+
+<div class="top-line"></div>
+<div class="blueprint-grid"></div>
+<div class="grain"></div>
+
+<div class="amb-glow ag1"></div>
+<div class="amb-glow ag2"></div>
+<div class="amb-glow ag3"></div>
+
+<div class="page">
+
+<!-- MOBILE MENU -->
+
+<div class="mobile-menu" id="mobileMenu">
+
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="skills.html">Skills</a>
+    <a href="projects.html">Projects</a>
+    <a href="research.html" class="active">Research</a>
+    <a href="certifications.html">Certificates</a>
+    <a href="resume.html">Resume</a>
+    <a href="contact.html">Contact</a>
+
+</div>
+
+
+<!-- NAVIGATION -->
+
+<nav id="nav">
+
+    <a href="index.html" class="nav-brand">
+        <span class="dot"></span>Rimi
+    </a>
+
+    <ul class="nav-links">
+
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="research.html" class="active">Research</a></li>
+        <li><a href="certifications.html">Certificates</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="contact.html">Contact</a></li>
+
+    </ul>
+
+    <a class="nav-cta" href="contact.html">
+        Let's Talk
+    </a>
+
+    <button class="nav-ham" id="navHam" aria-label="Open menu">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+</nav>
+
+
+<!-- =====================================
+     RESEARCH SECTION
+===================================== -->
+
+<section id="research">
+
+    <!-- HEADER -->
+
+    <div class="research-header">
+
+        <div class="sec-tag">
+            Academic work
+        </div>
+
+        <h2 class="sec-h">
+            Research &amp; <span class="accent">thesis.</span>
+        </h2>
+
+    </div>
+
+
+    <!-- ECG DIVIDER -->
+
+    <div class="ecg-divider" aria-hidden="true">
+
+        <svg viewBox="0 0 1200 44" preserveAspectRatio="none">
+
+            <path
+                d="M0 22 L520 22 L540 4 L560 40 L580 22 L1200 22"
+                fill="none"
+                stroke="#00C97A"
+                stroke-width="1.5"
+            />
+
+        </svg>
+
+    </div>
+
+
+    <!-- =====================================
+         RESEARCH 01: LUMBAR DISC HERNIATION
+    ====================================== -->
+
+    <article class="research-main-card rv">
+
+        <div class="research-photo">
+
+            <img
+                src="assets/lumbar.jpg"
+                alt="Sagittal lumbar spine MRI showing lumbar vertebrae and intervertebral discs"
+            >
+
+            <span>Lumbar MRI</span>
+
+        </div>
+
+
+        <div class="study-copy">
+
+            <div class="research-type-badge">
+
+                <i class="fas fa-x-ray"></i>
+                Final-year project
+
+            </div>
+
+
+            <h3 class="research-title-main">
+                Lumbar Disc Herniation
+            </h3>
+
+
+            <p class="research-fullname">
+                Explainable detection of lumbar disc herniation using MRI
+            </p>
+
+
+            <p class="research-abstract">
+
+                A sagittal MRI passes through two
+                <strong>YOLOv8</strong> detectors — the lumbar
+                region at 99.50% mAP and the discs at 97.80% mAP —
+                then a custom <strong>VGG19–ResNet50 hybrid</strong>
+                labels the disc.
+
+                The hybrid reaches 96.43% accuracy, ahead of
+                ResNet50 at 96.13%, VGG19 at 94.35%, and
+                Inception at 93.15%.
+
+                <strong>Grad-CAM</strong> can be drawn on the hybrid
+                so the highlighted region sits next to the label.
+
+                The Flask app is in the repo.
+                There is no public live demo yet.
+
+            </p>
+
+
+            <div class="metric-line">
+
+                <span>Custom hybrid</span>
+                <b>96.43%</b>
+
+            </div>
+
+
+            <div class="metric-line">
+
+                <span>Region · discs</span>
+                <b>99.50% · 97.80% mAP</b>
+
+            </div>
+
+
+            <div class="research-links">
+
+                <a
+                    class="rlink rlink-primary"
+                    href="https://github.com/hafizashadafrimi/Lumbar-Disc-Herniation-Detection"
+                    target="_blank"
+                    rel="noopener"
+                >
+
+                    <i class="fab fa-github"></i>
+                    Flask repo
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </article>
+
+
+    <!-- LUMBAR MODEL COMPARISON -->
+
+    <div class="research-models-row rv">
+
+
+        <div class="model-card best">
+
+            <div class="model-name">
+                Custom hybrid
+            </div>
+
+            <div class="model-type">
+                VGG19 + ResNet50
+            </div>
+
+            <div class="model-acc">
+
+                <div class="acc-bar">
+
+                    <div class="acc-fill" data-w="96.43"></div>
+
+                </div>
+
+                <div class="acc-val">
+                    96.43%
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="model-card">
+
+            <div class="model-name">
+                ResNet50
+            </div>
+
+            <div class="model-type">
+                Backbone
+            </div>
+
+            <div class="model-acc">
+
+                <div class="acc-bar">
+
+                    <div class="acc-fill" data-w="96.13"></div>
+
+                </div>
+
+                <div class="acc-val">
+                    96.13%
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="model-card">
+
+            <div class="model-name">
+                VGG19
+            </div>
+
+            <div class="model-type">
+                Backbone
+            </div>
+
+            <div class="model-acc">
+
+                <div class="acc-bar">
+
+                    <div class="acc-fill" data-w="94.35"></div>
+
+                </div>
+
+                <div class="acc-val">
+                    94.35%
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="model-card">
+
+            <div class="model-name">
+                Inception
+            </div>
+
+            <div class="model-type">
+                Backbone
+            </div>
+
+            <div class="model-acc">
+
+                <div class="acc-bar">
+
+                    <div class="acc-fill" data-w="93.15"></div>
+
+                </div>
+
+                <div class="acc-val">
+                    93.15%
+                </div>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+
+    <!-- =====================================
+         RESEARCH 02: PNEUMONIA DETECTION
+    ====================================== -->
+
+    <article class="research-main-card flip rv">
+
+
+        <div class="study-copy">
+
+            <div class="research-type-badge">
+
+                <i class="fas fa-lungs"></i>
+                Imaging study
+
+            </div>
+
+
+            <h3 class="research-title-main">
+                Pneumonia Detection
+            </h3>
+
+
+            <p class="research-fullname">
+                Chest X-ray classification with Grad-CAM
+            </p>
+
+
+            <p class="research-abstract">
+
+                The same comparison, on radiographs.
+                The proposed <strong>hybrid</strong> reaches 87%.
+
+                <strong>VGG19, ResNet50, and InceptionV3</strong>
+                each reach 83%.
+
+                <strong>Grad-CAM</strong> shows which part of the
+                film the hybrid used.
+
+                This is a research demo, not a diagnosis.
+
+            </p>
+
+
+            <div class="metric-line">
+
+                <span>Proposed hybrid</span>
+                <b>87%</b>
+
+            </div>
+
+
+            <div class="metric-line">
+
+                <span>VGG19 · ResNet50 · InceptionV3</span>
+                <b>83% each</b>
+
+            </div>
+
+
+        </div>
+
+
+        <!-- PNEUMONIA CHEST X-RAY IMAGE -->
+
+        <div class="research-photo">
+
+            <img
+                src="assets\phemonia xray.jpg"
+                alt="Frontal chest X-ray for pneumonia detection research"
+            >
+
+            <span>Chest X-ray</span>
+
+        </div>
+
+
+    </article>
+
+
+    <!-- PNEUMONIA MODEL COMPARISON -->
+
+    <div class="research-models-row rv">
+
+
+        <div class="model-card best">
+
+            <div class="model-name">
+                Proposed hybrid
+            </div>
+
+            <div class="model-type">
+                Custom
+            </div>
+
+            <div class="model-acc">
+
+                <div class="acc-bar">
+
+                    <div class="acc-fill" data-w="87"></div>
+
+                </div>
+
+                <div class="acc-val">
+                    87%
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="model-card">
+
+            <div class="model-name">
+                VGG19
+            </div>
+
+            <div class="model-type">
+                Backbone
+            </div>
+
+            <div class="model-acc">
+
+                <div class="acc-bar">
+
+                    <div class="acc-fill" data-w="83"></div>
+
+                </div>
+
+                <div class="acc-val">
+                    83%
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="model-card">
+
+            <div class="model-name">
+                ResNet50
+            </div>
+
+            <div class="model-type">
+                Backbone
+            </div>
+
+            <div class="model-acc">
+
+                <div class="acc-bar">
+
+                    <div class="acc-fill" data-w="83"></div>
+
+                </div>
+
+                <div class="acc-val">
+                    83%
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="model-card">
+
+            <div class="model-name">
+                InceptionV3
+            </div>
+
+            <div class="model-type">
+                Backbone
+            </div>
+
+            <div class="model-acc">
+
+                <div class="acc-bar">
+
+                    <div class="acc-fill" data-w="83"></div>
+
+                </div>
+
+                <div class="acc-val">
+                    83%
+                </div>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+</div>
+
+
+<!-- =====================================
+     FOOTER
+===================================== -->
+
+<footer>
+
+    <div>
+        Hafiza Shadaf Rimi · Dhaka
+    </div>
+
+
+    <div class="footer-links">
+
+        <a href="projects.html">
+            Projects
+        </a>
+
+        <a
+            href="https://github.com/hafizashadafrimi/Lumbar-Disc-Herniation-Detection"
+            target="_blank"
+            rel="noopener"
+        >
+            Lumbar repo
+        </a>
+
+        <a href="index.html">
+            Home
+        </a>
+
+    </div>
+
+
+    <div>
+        &copy; 2026 Hafiza Shadaf Rimi
+    </div>
+
+</footer>
+
+
+<!-- JAVASCRIPT -->
+
+<script src="js/main.js"></script>
+
+</body>
+</html>

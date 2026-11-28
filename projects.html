@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects — Hafiza Shadaf Rimi</title>
+<meta name="description" content="Flutter apps by Hafiza Shadaf Rimi: CraftyBay, Firebase tasks, expense tracking, maps, inventory, and more.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="subpage">
+<div class="top-line"></div>
+<div class="blueprint-grid"></div>
+<div class="grain"></div>
+<div class="amb-glow ag1"></div>
+<div class="amb-glow ag2"></div>
+<div class="amb-glow ag3"></div>
+<div class="page">
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="skills.html">Skills</a>
+  <a href="projects.html" class="active">Projects</a>
+  <a href="research.html">Research</a>
+  <a href="certifications.html">Certificates</a>
+  <a href="resume.html">Resume</a>
+  <a href="contact.html">Contact</a>
+</div>
+<nav id="nav">
+  <a href="index.html" class="nav-brand"><span class="dot"></span>Rimi</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="skills.html">Skills</a></li>
+    <li><a href="projects.html" class="active">Projects</a></li>
+    <li><a href="research.html">Research</a></li>
+    <li><a href="certifications.html">Certificates</a></li>
+    <li><a href="resume.html">Resume</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <a class="nav-cta" href="contact.html">Let's Talk</a>
+  <button class="nav-ham" id="navHam" aria-label="Open menu"><span></span><span></span><span></span></button>
+</nav>
+
+<header class="page-hero">
+  <div class="proj-head-row">
+    <div>
+      <div class="sec-eyebrow">Selected work</div>
+      <h1 class="sec-h">Selected works.<span class="line2 gold-text">Engineered value.</span></h1>
+    </div>
+    <div class="proj-count-badge"><b>10</b> featured builds</div>
+  </div>
+  <p class="sec-sub">These are Flutter apps from the Ostad track, plus one earlier web project that is live on Netlify. Research systems live on their own page.</p>
+  <div class="proj-filters">
+    <button class="pf-btn active" data-filter="all" type="button">All</button>
+    <button class="pf-btn" data-filter="device" type="button">On device</button>
+    <button class="pf-btn" data-filter="cloud" type="button">Cloud &amp; API</button>
+    <button class="pf-btn" data-filter="web" type="button">Web</button>
+  </div>
+</header>
+
+<section style="padding-top:1rem">
+  <div class="proj-list">
+
+    <article class="proj-row rv" id="craftybay" data-cat="cloud">
+      <div>
+        <div class="proj-idx">01 · E-commerce</div>
+        <h2 class="proj-title">CraftyBay</h2>
+        <p class="proj-desc">A Flutter shop with catalog, search, product details, reviews, wishlist, and a cart. Sign-up uses email checks, profiles hold order context, and GetX keeps the UI in sync with a REST API for products, cart, orders, reviews, and wishlist. JWT sits on the requests. Payments, push, and order tracking are still on the roadmap.</p>
+        <div class="proj-tags"><span class="ptag">Flutter</span><span class="ptag">GetX</span><span class="ptag">REST</span><span class="ptag">JWT</span></div>
+        <div class="proj-links">
+          <a class="plink primary" href="https://github.com/hafizashadafrimi/Ecommerce_Craft_Bay-" target="_blank" rel="noopener"><i class="fab fa-github"></i> Source</a>
+        </div>
+      </div>
+      <div class="proj-panel">
+        <div class="proj-media">
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1200&q=80" alt="CraftyBay, a shopping app">
+          <span class="proj-media-tag"><span class="dot"></span>Flutter · Android &amp; iOS</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="proj-row rv" id="firebase-tasks" data-cat="cloud">
+      <div>
+        <div class="proj-idx">02 · Firebase</div>
+        <h2 class="proj-title">Firebase Task Manager</h2>
+        <p class="proj-desc">Tasks live under the signed-in user in Cloud Firestore, with title, description, due date, priority, and completion. Auth covers email, Google sign-in, and password reset. Search and filters split All, Pending, and Completed. FCM plus local notifications can open the related task when the payload carries a task id.</p>
+        <div class="proj-tags"><span class="ptag">Flutter</span><span class="ptag">Firebase Auth</span><span class="ptag">Firestore</span><span class="ptag">FCM</span></div>
+        <div class="proj-links">
+          <a class="plink primary" href="https://github.com/hafizashadafrimi/firebase_task_manager" target="_blank" rel="noopener"><i class="fab fa-github"></i> Source</a>
+        </div>
+      </div>
+      <div class="proj-panel">
+        <div class="proj-media">
+          <img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=1200&q=80" alt="Task list">
+          <span class="proj-media-tag"><span class="dot"></span>Cloud · Notifications</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="proj-row rv" id="expense" data-cat="device">
+      <div>
+        <div class="proj-idx">03 · SQLite</div>
+        <h2 class="proj-title">Expense Tracker</h2>
+        <p class="proj-desc">Income and expenses stay in <em>expense_tracker.db</em>. The dashboard shows total income, total expense, and balance, and those numbers move as soon as a row is saved, edited, or deleted. The form requires a title, a positive amount, a category, a type, and a date. Delete asks for confirmation. Income is green, expenses are rose.</p>
+        <div class="proj-tags"><span class="ptag">Flutter</span><span class="ptag">SQLite</span><span class="ptag">CRUD</span></div>
+        <div class="proj-links">
+          <a class="plink primary" href="https://github.com/hafizashadafrimi/Expense-Tracker-App" target="_blank" rel="noopener"><i class="fab fa-github"></i> Source</a>
+        </div>
+      </div>
+      <div class="proj-panel">
+        <div class="proj-media">
+          <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1200&q=80" alt="Expense tracking">
+          <span class="proj-media-tag"><span class="dot"></span>On device</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="proj-row rv" id="location" data-cat="device">
+      <div>
+        <div class="proj-idx">04 · Maps</div>
+        <h2 class="proj-title">Real-time location tracker</h2>
+        <p class="proj-desc">An Android Flutter app that follows the device with Google Maps and Geolocator. Position refreshes about every 10 seconds and a blue polyline draws the path that was just walked.</p>
+        <div class="proj-tags"><span class="ptag">Flutter</span><span class="ptag">Google Maps</span><span class="ptag">Geolocator</span></div>
+        <div class="proj-links">
+          <a class="plink primary" href="https://github.com/hafizashadafrimi/-Real-Time-Location-Tracker-google-maps-Geolocator" target="_blank" rel="noopener"><i class="fab fa-github"></i> Source</a>
+        </div>
+      </div>
+      <div class="proj-panel">
+        <div class="proj-media">
+          <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?w=1200&q=80" alt="Map route">
+          <span class="proj-media-tag"><span class="dot"></span>Android · Maps</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="proj-row rv" id="inventory" data-cat="cloud">
+      <div>
+        <div class="proj-idx">05 · REST</div>
+        <h2 class="proj-title">Inventory manager</h2>
+        <p class="proj-desc">Products come from the Ostad CRUD API. The app lists them, creates and updates through forms, deletes after a confirm step, and can search, sort, and switch between list and grid. Quantity times unit price is calculated on the form. Pull to refresh reloads the server, and a history view keeps recently deleted items.</p>
+        <div class="proj-tags"><span class="ptag">Flutter</span><span class="ptag">HTTP</span><span class="ptag">Material 3</span></div>
+        <div class="proj-links">
+          <a class="plink primary" href="https://github.com/hafizashadafrimi/Inventory-Management-App-Rest-API-CURD" target="_blank" rel="noopener"><i class="fab fa-github"></i> Source</a>
+        </div>
+      </div>
+      <div class="proj-panel">
+        <div class="proj-media">
+          <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=1200&q=80" alt="Inventory shelves">
+          <span class="proj-media-tag"><span class="dot"></span>REST API</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="proj-row rv" id="contacts" data-cat="device">
+      <div>
+        <div class="proj-idx">06 · SQLite</div>
+        <h2 class="proj-title">Contact manager</h2>
+        <p class="proj-desc">A local address book: add, view, update, and delete contacts, search the list, and mark favorites. Everything is stored in SQLite on the device.</p>
+        <div class="proj-tags"><span class="ptag">Flutter</span><span class="ptag">SQLite</span><span class="ptag">Search</span></div>
+        <div class="proj-links">
+          <a class="plink primary" href="https://github.com/hafizashadafrimi/contact_management_app" target="_blank" rel="noopener"><i class="fab fa-github"></i> Source</a>
+        </div>
+      </div>
+      <div class="proj-panel">
+        <div class="proj-media">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1200&q=80" alt="Contacts on a laptop">
+          <span class="proj-media-tag"><span class="dot"></span>On device</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="proj-row rv" id="calorie" data-cat="device">
+      <div>
+        <div class="proj-idx">07 · Daily log</div>
+        <h2 class="proj-title">Calorie tracker</h2>
+        <p class="proj-desc">Add foods with a name and a positive calorie count, see them in a list, and delete one at a time. The screen keeps a running total against a 2,000 kcal day and shows what is left. Data sits in memory, so it clears when the app restarts — that limit is part of the assignment.</p>
+        <div class="proj-tags"><span class="ptag">Flutter</span><span class="ptag">ListView</span><span class="ptag">Validation</span></div>
+        <div class="proj-links">
+          <a class="plink primary" href="https://github.com/hafizashadafrimi/Calorie-Tracking-App" target="_blank" rel="noopener"><i class="fab fa-github"></i> Source</a>
+        </div>
+      </div>
+      <div class="proj-panel">
+        <div class="proj-media">
+          <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=1200&q=80" alt="A meal being logged">
+          <span class="proj-media-tag"><span class="dot"></span>In memory</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="proj-row rv" id="notes" data-cat="device">
+      <div>
+        <div class="proj-idx">08 · Hive</div>
+        <h2 class="proj-title">Notes</h2>
+        <p class="proj-desc">Create, open, edit, and delete notes, and search them by title. Hive keeps the notes on the device after a restart. There is no account.</p>
+        <div class="proj-tags"><span class="ptag">Flutter</span><span class="ptag">Hive</span><span class="ptag">Search</span></div>
+        <div class="proj-links">
+          <a class="plink primary" href="https://github.com/hafizashadafrimi/Note-Management-App" target="_blank" rel="noopener"><i class="fab fa-github"></i> Source</a>
+        </div>
+      </div>
+      <div class="proj-panel">
+        <div class="proj-media">
+          <img src="https://images.unsplash.com/photo-1517842645767-c639042777db?w=1200&q=80" alt="Notes on a desk">
+          <span class="proj-media-tag"><span class="dot"></span>On device</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="proj-row rv" id="temperature" data-cat="device">
+      <div>
+        <div class="proj-idx">09 · Utility</div>
+        <h2 class="proj-title">Temperature converter</h2>
+        <p class="proj-desc">Type a temperature, pick Celsius to Fahrenheit or the reverse, and convert. The result is shown to two decimal places. An empty box or a value that is not a number is rejected before any conversion runs. Nothing is stored.</p>
+        <div class="proj-tags"><span class="ptag">Flutter</span><span class="ptag">Forms</span><span class="ptag">Validation</span></div>
+        <div class="proj-links">
+          <a class="plink primary" href="https://github.com/hafizashadafrimi/Temperature_Converter" target="_blank" rel="noopener"><i class="fab fa-github"></i> Source</a>
+        </div>
+      </div>
+      <div class="proj-panel">
+        <div class="proj-media">
+          <img src="https://images.unsplash.com/photo-1504608524841-42fe6f032b4b?w=1200&q=80" alt="Weather and temperature">
+          <span class="proj-media-tag"><span class="dot"></span>No database</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="proj-row rv" id="medipath" data-cat="web">
+      <div>
+        <div class="proj-idx">10 · Web</div>
+        <h2 class="proj-title">MediPath</h2>
+        <p class="proj-desc">An earlier healthcare web interface: an indoor, multi-floor wayfinding companion. The live build opens on a splash that reads “Find Your Way, Floor by Floor.”</p>
+        <div class="proj-tags"><span class="ptag">HTML</span><span class="ptag">CSS</span><span class="ptag">Netlify</span></div>
+        <div class="proj-links">
+          <a class="plink primary" href="https://meek-gelato-4bc174.netlify.app/" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> Live</a>
+          <a class="plink" href="https://github.com/hafizashadafrimi/MediPath" target="_blank" rel="noopener"><i class="fab fa-github"></i> Source</a>
+        </div>
+      </div>
+      <div class="proj-panel">
+        <div class="proj-media">
+          <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=1200&q=80" alt="Hospital corridor for MediPath">
+          <span class="proj-media-tag"><span class="dot"></span>Web · Live</span>
+        </div>
+      </div>
+    </article>
+
+  </div>
+
+  <div class="panel rv" style="margin-top:1.5rem">
+    <h3>Also on GitHub</h3>
+    <p class="sec-sub" style="margin-top:0;margin-bottom:.9rem">Smaller exercises from the same course. I am not dressing them up as full products.</p>
+    <div class="also-list">
+      <a href="https://github.com/hafizashadafrimi/Task-Manager-App" target="_blank" rel="noopener">Task Manager</a>
+      <a href="https://github.com/hafizashadafrimi/Product-Cart-App---Provider-main" target="_blank" rel="noopener">Product cart · Provider</a>
+      <a href="https://github.com/hafizashadafrimi/personal_profile_ui" target="_blank" rel="noopener">Profile UI</a>
+      <a href="https://github.com/hafizashadafrimi/flutter_profile_ui" target="_blank" rel="noopener">Flutter profile UI</a>
+      <a href="https://github.com/hafizashadafrimi/Blood-Request-UI" target="_blank" rel="noopener">Blood request UI</a>
+      <a href="https://github.com/hafizashadafrimi/contact-list-ui" target="_blank" rel="noopener">Contact list UI</a>
+      <a href="https://github.com/hafizashadafrimi" target="_blank" rel="noopener">Full profile →</a>
+    </div>
+  </div>
+</section>
+</div>
+<footer>
+  <div>Hafiza Shadaf Rimi · Dhaka</div>
+  <div class="footer-links">
+    <a href="https://github.com/hafizashadafrimi" target="_blank" rel="noopener">GitHub</a>
+    <a href="research.html">Research</a>
+    <a href="index.html">Home</a>
+  </div>
+  <div>&copy; 2026 Hafiza Shadaf Rimi</div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

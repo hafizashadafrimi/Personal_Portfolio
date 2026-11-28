@@ -1,0 +1,388 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Certificates — Hafiza Shadaf Rimi</title>
+
+<meta name="description" content="Flutter development certification earned by Hafiza Shadaf Rimi from Ostad.">
+
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<link rel="stylesheet" href="css/style.css">
+
+<style>
+
+/* ==============================
+   CERTIFICATE IMAGE
+============================== */
+
+
+/* ==============================
+   CERTIFICATE IMAGE - FIXED SIZE
+============================== */
+
+.certificate-section {
+  padding-top: 0.5rem;
+}
+
+.certificate-container {
+  max-width: 780px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.certificate-card {
+  width: 100%;
+  position: relative;
+  padding: 8px;
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 10px;
+  background: rgba(255,255,255,0.035);
+  overflow: hidden;
+  transition: transform 0.3s ease,
+              border-color 0.3s ease;
+}
+
+.certificate-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(235,185,70,0.5);
+}
+
+.certificate-card > a {
+  display: block;
+  width: 100%;
+}
+
+.certificate-image {
+  display: block;
+  width: 100%;
+  max-height: 480px;
+  height: auto;
+  object-fit: contain;
+  border-radius: 5px;
+}
+
+.certificate-caption {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 16px 8px 8px;
+}
+
+.certificate-caption h2 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1.05rem;
+  margin: 0 0 6px;
+}
+
+.certificate-caption p {
+  font-size: 0.85rem;
+  opacity: 0.7;
+  margin: 0;
+}
+
+.certificate-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 13px;
+  border: 1px solid rgba(235,185,70,0.35);
+  border-radius: 30px;
+  color: #e8bd61;
+  font-size: 0.78rem;
+}
+
+.certificate-note {
+  margin-top: 15px;
+  text-align: center;
+  opacity: 0.7;
+  font-size: 0.8rem;
+}
+
+@media (max-width: 768px) {
+
+  .certificate-container {
+    max-width: 95%;
+  }
+
+  .certificate-image {
+    max-height: 350px;
+  }
+
+  .certificate-caption {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .certificate-image {
+    max-height: 260px;
+  }
+
+}
+
+
+</style>
+
+</head>
+
+
+<body class="subpage">
+
+<div class="top-line"></div>
+<div class="blueprint-grid"></div>
+<div class="grain"></div>
+
+<div class="amb-glow ag1"></div>
+<div class="amb-glow ag2"></div>
+<div class="amb-glow ag3"></div>
+
+
+<div class="page">
+
+  <!-- MOBILE MENU -->
+
+  <div class="mobile-menu" id="mobileMenu">
+
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="skills.html">Skills</a>
+    <a href="projects.html">Projects</a>
+    <a href="research.html">Research</a>
+    <a href="certifications.html" class="active">Certificates</a>
+    <a href="resume.html">Resume</a>
+    <a href="contact.html">Contact</a>
+
+  </div>
+
+
+  <!-- NAVIGATION -->
+
+  <nav id="nav">
+
+    <a href="index.html" class="nav-brand">
+      <span class="dot"></span>Rimi
+    </a>
+
+    <ul class="nav-links">
+
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="research.html">Research</a></li>
+      <li><a href="certifications.html" class="active">Certificates</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="contact.html">Contact</a></li>
+
+    </ul>
+
+    <a class="nav-cta" href="contact.html">Let's Talk</a>
+
+    <button class="nav-ham" id="navHam" aria-label="Open menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+  </nav>
+
+
+  <!-- PAGE HERO -->
+
+  <header class="page-hero">
+
+    <div class="sec-eyebrow">
+      Certificates
+    </div>
+
+    <h1 class="sec-h">
+      Learning,
+      <span class="line2 gold-text">
+        recognised.
+      </span>
+    </h1>
+
+    <p class="sec-sub">
+      Professional training, continuous learning, and skills
+      developed through hands-on experience.
+    </p>
+
+  </header>
+
+
+  <!-- CERTIFICATE SECTION -->
+
+  <section class="certificate-section">
+
+    <div class="certificate-container">
+
+      <div class="certificate-card rv">
+
+        <a
+          href="assets/Rimi-Certificate.jpg"
+          target="_blank"
+          rel="noopener"
+          aria-label="View full Ostad certificate"
+        >
+
+          <img
+            src="assets\Rimi Ceritificate.jpg"
+            alt="Ostad Certificate of Completion awarded to Hafiza Shadaf Rimi for completing App Development with Flutter"
+            class="certificate-image"
+            loading="lazy"
+          >
+
+        </a>
+
+        <div class="certificate-caption">
+
+          <div>
+
+            <h2>
+              App Development with Flutter
+            </h2>
+
+            <p>
+              Ostad · Certificate of Completion
+            </p>
+
+          </div>
+
+          <div class="certificate-badge">
+
+            <i class="fas fa-certificate"></i>
+
+            Successfully Completed
+
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <p class="certificate-note">
+
+        <i class="fas fa-expand"></i>
+
+        Click the certificate to view the full image.
+
+      </p>
+
+    </div>
+
+
+    <!-- COURSE SKILLS -->
+
+    <div class="panel rv" style="margin-top:2rem">
+
+      <h3>Skills gained through learning</h3>
+
+      <p class="about-text">
+
+        Through the Flutter development course at Ostad,
+        I explored mobile application development and
+        practiced building applications using different
+        tools, frameworks, and technologies.
+
+      </p>
+
+      <div class="cert-meta" style="margin-top:1rem">
+
+        <span class="skill-tag core">Flutter</span>
+        <span class="skill-tag">Dart</span>
+        <span class="skill-tag">Firebase</span>
+        <span class="skill-tag">SQLite</span>
+        <span class="skill-tag">REST API</span>
+        <span class="skill-tag">GetX</span>
+        <span class="skill-tag">Provider</span>
+
+      </div>
+
+    </div>
+
+
+    <!-- RELATED PROJECTS -->
+
+    <div class="panel rv" style="margin-top:1.4rem">
+
+      <h3>Learning beyond the certificate</h3>
+
+      <p class="about-text">
+
+        I believe practical implementation is an important
+        part of learning. Explore the projects where I have
+        applied my development skills.
+
+      </p>
+
+      <a href="projects.html" class="nav-cta"
+         style="display:inline-block;margin-top:1rem">
+
+        Explore My Projects
+        <i class="fas fa-arrow-right"></i>
+
+      </a>
+
+    </div>
+
+
+  
+
+  </section>
+
+</div>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+  <div>
+    Hafiza Shadaf Rimi · Dhaka
+  </div>
+
+  <div class="footer-links">
+
+    <a href="projects.html">Projects</a>
+
+    <a
+      href="https://github.com/hafizashadafrimi"
+      target="_blank"
+      rel="noopener"
+    >
+      GitHub
+    </a>
+
+    <a href="index.html">Home</a>
+
+  </div>
+
+  <div>
+    &copy; 2026 Hafiza Shadaf Rimi
+  </div>
+
+</footer>
+
+
+<script src="js/main.js"></script>
+
+</body>
+</html>
